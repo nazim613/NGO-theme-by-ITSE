@@ -646,6 +646,13 @@ function arpan_register_homepage_settings() {
         'arpan_social_instagram',
         'arpan_social_youtube',
         'arpan_footer_copyright',
+
+        // Bottom Floating Bar Options
+        'arpan_bottom_bar_enable',
+        'arpan_bottom_bar_wa_text',
+        'arpan_bottom_bar_wa_link',
+        'arpan_bottom_bar_donate_text',
+        'arpan_bottom_bar_donate_link',
     );
 
     foreach ( $hf_settings as $hf_setting ) {

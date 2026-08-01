@@ -35,6 +35,9 @@ if ( ! defined( 'ABSPATH' ) ) {
                     <li data-tab="social-settings">
                         <span class="itse-section-label"><i class="dashicons dashicons-share"></i> <?php esc_html_e( 'Social Media Links', 'arpan-animal-ngo' ); ?></span>
                     </li>
+                    <li data-tab="bottom-bar-settings">
+                        <span class="itse-section-label"><i class="dashicons dashicons-phone"></i> <?php esc_html_e( 'Floating Bottom Bar', 'arpan-animal-ngo' ); ?></span>
+                    </li>
                 </ul>
 
                 <div class="itse-sidebar-footer">
@@ -99,6 +102,41 @@ if ( ! defined( 'ABSPATH' ) ) {
                     <div class="itse-form-group">
                         <label for="arpan_social_youtube"><?php esc_html_e( 'YouTube Channel URL', 'arpan-animal-ngo' ); ?></label>
                         <input type="url" id="arpan_social_youtube" name="arpan_social_youtube" value="<?php echo esc_url( get_option( 'arpan_social_youtube', get_theme_mod( 'arpan_social_youtube', '#' ) ) ); ?>" class="large-text">
+                    </div>
+                </div>
+
+                <!-- 4. Floating Bottom Bar Settings -->
+                <div class="itse-tab-content" id="tab-bottom-bar-settings">
+                    <h2><?php esc_html_e( 'Floating Sticky Bottom Bar', 'arpan-animal-ngo' ); ?></h2>
+                    <div class="itse-form-group">
+                        <label for="arpan_bottom_bar_enable"><?php esc_html_e( 'Enable Floating Bottom Bar', 'arpan-animal-ngo' ); ?></label>
+                        <select id="arpan_bottom_bar_enable" name="arpan_bottom_bar_enable" class="regular-text">
+                            <option value="yes" <?php selected( get_option( 'arpan_bottom_bar_enable', 'yes' ), 'yes' ); ?>>Yes (Show Floating Bar)</option>
+                            <option value="no" <?php selected( get_option( 'arpan_bottom_bar_enable', 'yes' ), 'no' ); ?>>No (Hide Bar)</option>
+                        </select>
+                    </div>
+
+                    <hr class="itse-divider">
+                    <h3 style="margin-top:15px; color:#1e293b;"><?php esc_html_e( 'Left Button (WhatsApp)', 'arpan-animal-ngo' ); ?></h3>
+                    <div class="itse-form-group">
+                        <label for="arpan_bottom_bar_wa_text"><?php esc_html_e( 'Button Text', 'arpan-animal-ngo' ); ?></label>
+                        <input type="text" id="arpan_bottom_bar_wa_text" name="arpan_bottom_bar_wa_text" value="<?php echo esc_attr( get_option( 'arpan_bottom_bar_wa_text', 'WhatsApp' ) ); ?>" class="regular-text">
+                    </div>
+                    <div class="itse-form-group">
+                        <label for="arpan_bottom_bar_wa_link"><?php esc_html_e( 'WhatsApp Link / Number', 'arpan-animal-ngo' ); ?></label>
+                        <input type="text" id="arpan_bottom_bar_wa_link" name="arpan_bottom_bar_wa_link" value="<?php echo esc_attr( get_option( 'arpan_bottom_bar_wa_link', 'https://wa.me/919876543210' ) ); ?>" class="large-text" placeholder="https://wa.me/919876543210">
+                        <p class="description"><?php esc_html_e( 'Format: https://wa.me/919876543210 where 919876543210 is your WhatsApp number with country code.', 'arpan-animal-ngo' ); ?></p>
+                    </div>
+
+                    <hr class="itse-divider">
+                    <h3 style="margin-top:15px; color:#1e293b;"><?php esc_html_e( 'Right Button (Donate Now)', 'arpan-animal-ngo' ); ?></h3>
+                    <div class="itse-form-group">
+                        <label for="arpan_bottom_bar_donate_text"><?php esc_html_e( 'Button Text', 'arpan-animal-ngo' ); ?></label>
+                        <input type="text" id="arpan_bottom_bar_donate_text" name="arpan_bottom_bar_donate_text" value="<?php echo esc_attr( get_option( 'arpan_bottom_bar_donate_text', 'Donate Now' ) ); ?>" class="regular-text">
+                    </div>
+                    <div class="itse-form-group">
+                        <label for="arpan_bottom_bar_donate_link"><?php esc_html_e( 'Button Link', 'arpan-animal-ngo' ); ?></label>
+                        <input type="text" id="arpan_bottom_bar_donate_link" name="arpan_bottom_bar_donate_link" value="<?php echo esc_attr( get_option( 'arpan_bottom_bar_donate_link', '#donate' ) ); ?>" class="large-text" placeholder="#donate or https://yoursite.com/donate/">
                     </div>
                 </div>
 
