@@ -1,0 +1,103 @@
+/*
+Theme Name: NGO theme by (IT Solutions Experts)
+Theme URI: https://github.com/nazim613/NGO-theme-by-ITSE
+Author: IT Solutions Experts
+Author URI: https://itsolutionsexperts.in/
+Description: A premium, modern, and highly-performant WordPress theme with a floating Dynamic Island navbar, glassmorphism aesthetics, animated gradient buttons, and full Elementor compatibility. Tailored for animal rescue, rehabilitation, and wildlife welfare NGOs.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: arpan-animal-ngo
+Tags: custom-menu, featured-images, full-width-template, translation-ready, theme-options, dark
+*/
+
+/* --- Base Variables & Core Setup --- */
+:root {
+    /* Color Palette derived from the NGO Logo */
+    --color-bg-dark: #F8FAFC;          /* Premium Light background */
+    --color-bg-dark-rgb: 248, 250, 252;
+    
+    --color-card-bg: #ffffff;          /* White card fill */
+    --color-card-border: rgba(0, 0, 0, 0.06);
+    
+    --color-primary: #3AB0FF;          /* Sky Blue (from bird in logo) */
+    --color-primary-rgb: 58, 176, 255;
+    
+    --color-secondary: #FFE277;        /* Golden Yellow (from logo background circle) */
+    --color-secondary-rgb: 255, 226, 119;
+    
+    --color-dark-blue: #1E3A8A;       /* Indigo/Navy (from hands in logo) */
+    --color-dark-blue-rgb: 30, 58, 138;
+    
+    --color-text-primary: #1E293B;     /* Dark Slate Text */
+    --color-text-secondary: #64748B;   /* Slate Gray Text */
+    --color-text-dark: #0F172A;        /* Dark Slate */
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-dark-blue) 100%);
+    --gradient-accent: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    --gradient-glow: linear-gradient(90deg, #3AB0FF, #FFE277, #1E3A8A, #3AB0FF);
+    
+    /* Typography */
+    --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    
+    /* Layout */
+    --container-width: 1280px;
+    --navbar-height-normal: 80px;
+    --navbar-height-scrolled: 64px;
+    --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    --border-radius-premium: 24px;
+    --border-radius-pill: 9999px;
+}
+
+/* --- Base Resets --- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: #0F172A;
+    line-height: 1.25;
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: var(--transition-smooth);
+}
+
+a:hover {
+    color: var(--color-secondary);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Elementor custom fixes to match theme body */
+.elementor-section {
+    position: relative;
+}
