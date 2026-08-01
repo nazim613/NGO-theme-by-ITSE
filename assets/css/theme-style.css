@@ -2469,15 +2469,17 @@
     box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
 }
 
-/* Right Button: Donate Now Red/Coral Gradient */
+/* Right Button: Donate Now (Matches Top Navbar Button - Amber/Orange Gradient) */
 .arpan-floating-bottom-bar .btn-donate {
-    background: linear-gradient(135deg, #f43f5e 0%, #be123c 100%);
-    box-shadow: 0 4px 15px rgba(244, 63, 94, 0.4);
+    background: linear-gradient(135deg, #F59E0B 0%, #EA580C 100%);
+    color: #080E1A !important;
+    box-shadow: 0 4px 15px rgba(245, 158, 11, 0.45);
 }
 .arpan-floating-bottom-bar .btn-donate:hover {
-    background: linear-gradient(135deg, #e11d48 0%, #9f1239 100%);
+    background: linear-gradient(135deg, #d97706 0%, #c2410c 100%);
+    color: #ffffff !important;
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(244, 63, 94, 0.6);
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.65);
 }
 
 .arpan-floating-bottom-bar .btn-svg-icon {
